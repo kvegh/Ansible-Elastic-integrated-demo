@@ -380,11 +380,13 @@ remain byte-identical; undoing those five label-field changes reconstructs every
 original parsed value exactly. Encrypted roundtrip passed, with no plaintext file.
 Public source remains 0.1.6 because application code and tested pins are unchanged.
 Private label CaC implementation: `46722a845bec943a706f01405adbd8d13d967e84`.
-Live v41 label readback remains pending with the coordinator; this is source
+Live selected-test-AAP label readback remains pending with the coordinator; this
+is source
 verification, not application redeployment or formal review.
 Recorded 2026-12-13 10:47:47 CET; exact tool execution boundaries are not retained here.
 
 
-Latest rollout-scope correction: v41 only. Production/main AAP is excluded from
+Latest label rollout scope: the selected base-configured test AAP only.
+Production/main AAP is excluded from
 all label mutations. This source/documentation step performs no AAP writes or
 application deployment.
