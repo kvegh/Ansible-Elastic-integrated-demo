@@ -65,6 +65,18 @@ ordinary Controller deployment uses `capabilities: {}`. No EDA access, service
 user or public-trust lifecycle is implicitly required. An event-to-AAP trigger
 transport remains a separate unselected design.
 
+## Project-label migration
+
+The selected project label is `elastic`, superseding `elastic-integrated-demo`.
+Update `required_template_label`, the owned label definition and every owned
+template association together in the canonical encrypted capture. Keep existing
+source pins, identifiers, template settings, runtime payload ciphertexts and
+saved false deployment/growth authorizations unchanged. This label-only migration
+must not import missing use cases, create schedules or launch application jobs.
+Protected patch 0.0.14 implements the encrypted label edit and passes exact
+inverse-data and encrypted-roundtrip comparisons. The coordinated label-only
+rollout remains pending at this checkpoint.
+
 ## Acceptance
 
 Qualify the actual immutable shared EE, including Core, Python, collections,

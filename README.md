@@ -60,6 +60,28 @@ shared importer. Initial bootstrap and full automatic restoration must not be
 claimed until tested. [Functional verification](docs/functional-verification.md)
 documents the repeatable command, protected inputs and actual tested scope.
 
+## AAP project label
+
+The user selected `elastic` as this project's label on owned job templates,
+workflow job templates, inventories and schedules wherever the selected AAP
+supports labels. It supersedes `elastic-integrated-demo`. SCM Project objects
+are not label-capable. This changes classification only; it does not change
+source pins, workload inputs, schedules or application behavior.
+
+The canonical CaC remains whole-file Vault ciphertext in the private companion.
+Its label-definition, required-label metadata and owned template associations
+must change together through the established separate CaC Vault identity; runtime
+ciphertexts and secrets remain unchanged. Protected CaC patch 0.0.14 updates the
+required label, one label definition and all three template associations. An exact
+inverse comparison and encrypted round trip passed; coordinated publication and
+live readback remain pending. Public application source stays 0.1.6 with its tested
+pin unchanged. No new Vault source or full application redeployment is selected.
+
+
+The current label-only rollout is limited to the selected base-configured test
+AAP; production/main AAP is excluded. Exact target identity and application
+results belong in the owning private rollout record.
+
 ## Verified deployment — source 0.1.6
 
 The normal deployment and standalone verification passed against implementation

@@ -344,3 +344,47 @@ identity and protected runtime values were retained. All three successful
 native results and the before/after firewall proof are captured encrypted in
 the companion. No additional test run is needed for these documentation-only
 updates. Automatic shared import/restoration remains the separate pending gap.
+
+
+## 2026-12-13 — Select the Elastic project label
+
+- **User direction:** use `elastic`, superseding `elastic-integrated-demo`, on
+  owned label-capable AAP job templates, workflow job templates, inventories and
+  schedules. Store this decision in this project's own documentation and keep
+  the owning protected CaC aligned before live application.
+- **Decision and reason:** use the concise shared project taxonomy without
+  changing the existing application deployment design. Preserve source pins,
+  workload settings, schedule state, runtime ciphertext and all existing secrets.
+- **Implementation boundary:** the encrypted canonical capture must update its
+  required-label metadata, label definition and template associations together.
+  It uses the existing separate named `cac` Vault identity; do not infer a key
+  from another project's runtime or CaC credentials.
+- **Status:** approved naming decision recorded; the encrypted CaC patch and
+  coordinated live rollout remain pending. The current source version stays
+  0.1.6 because this public change is documentation only. No application workload,
+  Vault decryption, secret rotation, new credential source or formal review ran.
+- **Recorded:** 2026-12-13 10:40:59 CET; exact user-message time is unavailable.
+
+
+### Label-only encrypted CaC edit verified
+
+The user explicitly approved the label-only encrypted CaC edit after the native
+initial request was rejected. The same normal permission control then accepted
+the exact action using the previously established named CaC source. No alternate
+key, replacement credential source or permission bypass was used.
+
+Protected patch 0.0.14 changes only required-label metadata, one owned label
+definition and all three desired job-template label sets to `elastic`. Decryption,
+comparison and re-encryption stayed in memory. Both nested Runtime ciphertexts
+remain byte-identical; undoing those five label-field changes reconstructs every
+original parsed value exactly. Encrypted roundtrip passed, with no plaintext file.
+Public source remains 0.1.6 because application code and tested pins are unchanged.
+Private label CaC implementation: `46722a845bec943a706f01405adbd8d13d967e84`.
+Live v41 label readback remains pending with the coordinator; this is source
+verification, not application redeployment or formal review.
+Recorded 2026-12-13 10:47:47 CET; exact tool execution boundaries are not retained here.
+
+
+Latest rollout-scope correction: v41 only. Production/main AAP is excluded from
+all label mutations. This source/documentation step performs no AAP writes or
+application deployment.
